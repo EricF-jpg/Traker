@@ -14,6 +14,11 @@ npm install
 npm run dev
 ```
 
+(если данные выше команды не срабатывают, то еще вариант:
+npm.cmd install
+npm.cmd run dev
+)
+
 5. Открыть адрес, который покажет Vite (обычно `http://localhost:5173`).
 
 Для проверки production-сборки:
